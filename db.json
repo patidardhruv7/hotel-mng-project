@@ -1,0 +1,13 @@
+{
+  "rooms": [
+    { "id": 1, "name": "Deluxe Room", "type": "Deluxe", "price": 200, "availability": true, "features": ["AC","TV","Wifi"] },
+    { "id": 2, "name": "Standard Room", "type": "Standard", "price": 100, "availability": true, "features": ["Fan","Wifi"] },
+    { "id": 3, "name": "Suite", "type": "Suite", "price": 300, "availability": false, "features": ["AC","TV","Wifi","Mini Bar"] }
+  ],
+  "reservations": [
+    { "id": 1, "roomId": 1, "user": "admin", "checkIn": "2025-09-10", "checkOut": "2025-09-12" }
+  ],
+  "users": [
+    { "id": 1, "username": "admin", "password": "admin123" }
+  ]
+}
